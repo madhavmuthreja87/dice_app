@@ -1,4 +1,6 @@
 # dice_app
+<img width="691" height="697" alt="image" src="https://github.com/user-attachments/assets/c4b1d9ef-547f-465e-9cd2-7ba72e9af4a2" />
+<img width="692" height="698" alt="image" src="https://github.com/user-attachments/assets/659339a6-5ec4-472f-be5a-10311331533a" />
 
 A new Flutter project.
 
